@@ -59,7 +59,7 @@ title.Size = UDim2.fromScale(0.9, 0.2)
 title.BackgroundTransparency = 1
 title.TextColor3 = Color3.fromRGB(255, 255, 255)
 title.Font = Enum.Font.SourceSans
-title.Text = lib_main_name
+title.Text = lib_main_name .. lib_version
 title.TextScaled = true
 title.TextXAlignment = Enum.TextXAlignment.Left
 
